@@ -1,5 +1,7 @@
 # qlib
 
+[![CI](https://github.com/IoakeimKyrgiafinis/btc-autocallable-model-risk/actions/workflows/ci.yml/badge.svg)](https://github.com/IoakeimKyrgiafinis/btc-autocallable-model-risk/actions/workflows/ci.yml)
+
 A C++20 engine for pricing, hedging and model-reserving a BTC autocallable, validated on 83 months of Deribit data.
 
 ## The question
